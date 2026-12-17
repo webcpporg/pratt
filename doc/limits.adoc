@@ -101,7 +101,7 @@ with a stack of 1{nbsp}MiB, which keeps the margin the default keeps:
 
 [source,bash]
 ----
-clang++ --target=wasm32-wasip2 -std=c++20 \
+clang++ --target=wasm32-wasip2 -std=c++23 \
     -Wl,-z,stack-size=1048576 \
     program.cpp -o program.wasm
 ----

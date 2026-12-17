@@ -25,7 +25,7 @@ namespace {
 
 // tag::print[]
 /** Writes `line`, then its value in Boost.Decimal's shortest form, or its error. */
-void print(std::string_view line, const pratt::result<boost::decimal::decimal64_t>& value) {
+void print_value(std::string_view line, const pratt::result<boost::decimal::decimal64_t>& value) {
     std::cout << line << " -> ";
     if (value.has_error()) {
         std::cout << "error: " << value.error().message() << '\n';
@@ -54,7 +54,7 @@ int main() {
              "7 % 3",
              "1 / 3",
          }) {
-        print(line, calc::evaluate(line, env));
+        print_value(line, calc::evaluate(line, env));
     }
     // end::values[]
 
@@ -69,7 +69,7 @@ int main() {
              "a = b = 2",
              "a + b",
          }) {
-        print(line, calc::evaluate(line, env));
+        print_value(line, calc::evaluate(line, env));
     }
     // end::variables[]
 
@@ -85,14 +85,14 @@ int main() {
              "1 +",
              "1 $ 2",
          }) {
-        print(line, calc::evaluate(line, env));
+        print_value(line, calc::evaluate(line, env));
     }
     // end::errors[]
 
     // tag::writes[]
-    print("i = 1", calc::evaluate("i = 1", env));
-    print("i++ $", calc::evaluate("i++ $", env));
-    print("i", calc::evaluate("i", env));
-    print("x + 1 $", calc::evaluate("x + 1 $", env));
+    print_value("i = 1", calc::evaluate("i = 1", env));
+    print_value("i++ $", calc::evaluate("i++ $", env));
+    print_value("i", calc::evaluate("i", env));
+    print_value("x + 1 $", calc::evaluate("x + 1 $", env));
     // end::writes[]
 }

@@ -20,7 +20,7 @@ namespace calc = webcpp::pratt::calc;
 namespace {
 
 /** Writes `line`, then its value in the shortest form that reads back as the same double. */
-void print(std::string_view line, const pratt::result<double>& value) {
+void print_value(std::string_view line, const pratt::result<double>& value) {
     std::cout << line << " -> ";
     if (value.has_error()) {
         std::cout << "error: " << value.error().message() << '\n';
@@ -46,7 +46,7 @@ int main() {
              "2.25 ^ 0.5",
              "1 / 0",
          }) {
-        print(line, calc::evaluate(line, env));
+        print_value(line, calc::evaluate(line, env));
     }
     // end::double[]
 }

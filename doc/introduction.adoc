@@ -115,7 +115,7 @@ over after a whole expression.
 [#pratt-requirements]
 === Requirements
 
-* *A {cpp}20 compiler.* pratt's tests and examples are built and run on
+* *A {cpp}23 compiler.* pratt's tests and examples are built and run on
   every native lane of webcpp's continuous integration, on emscripten under
   node, and for wasm32-wasip2 and wasm32-wasip3 with the Clang of wasi-sdk,
   under wasmtime (<<pratt-testing>>).
