@@ -1,7 +1,7 @@
 # pratt
 
 pratt is a header-only engine for Pratt parsing, top-down operator
-precedence, in C++20, one of the libraries of
+precedence, in C++23, one of the libraries of
 [webcpp](https://github.com/webcpporg/webcpp), with a calculator built on it.
 
 The engine knows no token, no operator and no tree. A program gives it a

@@ -2,9 +2,9 @@
     "key": "pratt",
     "name": "pratt",
     "authors": ["R"],
-    "description": "A generic Pratt parser engine for C++20, with a decimal calculator built on it.",
+    "description": "A generic Pratt parser engine for C++23, with a decimal calculator built on it.",
     "category": ["Parsing"],
     "maintainers": ["R <github.overboard312@passmail.net>"],
-    "cxxstd": "20",
+    "cxxstd": "23",
     "port-of": null
 }

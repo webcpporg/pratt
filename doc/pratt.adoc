@@ -13,7 +13,7 @@
 :attribute-missing: warn
 
 pratt is a header-only engine for Pratt parsing, top-down operator
-precedence, in {cpp}20, one of the libraries of
+precedence, in {cpp}23, one of the libraries of
 https://github.com/webcpporg/webcpp[webcpp]. It knows no token, no operator
 and no tree: a program gives it a stream of tokens and a grammar that says
 what each token means, and gets back the grammar's node or an error, as a
